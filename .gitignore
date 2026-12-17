@@ -1,0 +1,12 @@
+# File konfigurasi database asli
+config.php
+
+# File rahasia
+.env
+
+# File sistem Windows
+Thumbs.db
+Desktop.ini
+
+# File sistem editor
+.vscode/
